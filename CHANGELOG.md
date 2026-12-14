@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+
+- Numbering registry as of 2026-12-14
+
 ## 0.5.0
 
 - Numbering registry as of 2026-12-07
